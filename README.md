@@ -146,7 +146,9 @@ Each report page focuses on a different business objective while maintaining con
 
 ### Supply Chain Operations Dashboard
 
-![Dashboard 2](YOUR_GITHUB_IMAGE_LINK_2)# Insights
+![Dashboard 2](YOUR_GITHUB_IMAGE_LINK_2)
+
+# Insights
 
 A two-page interactive supply chain analytics report was created on Power BI Desktop and was later published to Power BI Service.
 
